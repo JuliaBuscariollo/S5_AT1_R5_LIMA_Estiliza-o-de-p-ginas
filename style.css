@@ -2,15 +2,14 @@
 /* ESTILOS GERAIS                         */
 /* ====================================== */
 
-/* Fundo lilás suave: traz leveza e modernidade */
+/* Fundo azul escuro suave */
 body {
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f3e8ff;
-    color: #2c2a35;
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
+    background-color: #0a1f2f; /* azul escuro profundo */
+    color: #e6f4f1; /* branco azulado para leitura */
 }
 
-/* Mantém imagens proporcionais */
 img {
     max-width: 100%;
     height: auto;
@@ -22,13 +21,13 @@ img {
 /* ====================================== */
 
 #topo {
-    background: linear-gradient(135deg, #5c2d91, #8e44ad); /* Gradiente tech */
+    background: linear-gradient(135deg, #014d40, #0a1f2f); 
+    /* verde escuro → azul escuro */
     padding: 50px 20px;
-    color: white;
-    box-shadow: 0 4px 20px rgba(94, 0, 143, 0.4); /* Glow */
+    color: #e6f4f1;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.4);
 }
 
-/* Flex organiza o cabeçalho */
 .topo-conteudo {
     display: flex;
     align-items: center;
@@ -38,57 +37,56 @@ img {
     margin: auto;
 }
 
-/* Logo com brilho */
 .logo {
     width: 110px;
-    filter: drop-shadow(0px 0px 6px rgba(255,255,255,0.4));
+    filter: drop-shadow(0px 0px 6px rgba(255,255,255,0.25));
 }
 
-/* Título futurista */
 #topo h1 {
     font-size: 3rem;
     margin: 0;
     letter-spacing: 2px;
     font-weight: 700;
-    text-transform: uppercase;
+    color: #a8ffdf; /* verde claro neon para contraste */
 }
 
-/* Slogan com glow */
 .slogan {
-    font-size: 1.3rem;
-    font-weight: 600;
+    font-size: 1.2rem;
+    font-weight: 500;
     margin-top: 5px;
-    color: #e3d1ff;
-    text-shadow: 0 0 5px rgba(255,255,255,0.4);
+    color: #90fff4;
+    text-shadow: 0 0 8px rgba(0,255,255,0.4);
 }
 
-/* Textos institucionais */
 .descricao {
     margin-top: 15px;
-    line-height: 1.6;
+    line-height: 1.7;
     font-size: 1rem;
     max-width: 700px;
-    color: #f5eaff;
+    color: #c2fff2;
 }
 
-/* Linha decorativa futurista */
 #topo::after {
     content: "";
     display: block;
     width: 80%;
     height: 3px;
     margin: 30px auto 0;
-    background: linear-gradient(90deg, transparent, #ffffff, transparent);
-    opacity: 0.4;
+    background: linear-gradient(90deg, transparent, #a8ffdf, transparent);
+    opacity: 0.5;
 }
 
 
 /* ====================================== */
 /* MENU                                   */
 /* ====================================== */
+/* ====================================== */
+/* MENU – versão com barra mais grossa    */
+/* ====================================== */
 
 #menu {
-    background-color: #5c2d91;
+    background-color: #15453aa4;
+    padding: 25px 0;  /* AUMENTEI a altura do menu */
 }
 
 #menu ul {
@@ -97,23 +95,22 @@ img {
     padding: 0;
     display: flex;
     justify-content: center;
-    gap: 40px;
+    gap: 50px; /* um pouco mais de espaçamento entre itens */
 }
 
 #menu a {
-    color: white;
+    color: #a8ffdf;
     text-decoration: none;
     font-weight: bold;
-    padding: 15px 10px;
-    display: inline-block;
+    padding: 15px 15px;  /* aumentei o padding interno do link */
+    font-size: 1.1rem;   /* texto um pouco maior */
 }
 
-/* Hover roxo vibrante */
+/* Hover azul escuro brilhante */
 #menu a:hover {
-    background-color: #8e44ad;
+    background-color: #0e3f66;
     border-radius: 5px;
 }
-
 
 /* ====================================== */
 /* CONTEÚDO PRINCIPAL + SIDEBAR           */
@@ -126,20 +123,20 @@ img {
     flex-wrap: wrap;
 }
 
-/* Área principal */
 #principal {
     flex: 3;
-    background-color: #ffffff;
+    background-color: #102b40; /* azul escuro */
     padding: 20px;
     border-radius: 10px;
+    color: #e6f4f1;
 }
 
-/* Sidebar lilás */
 #lateral {
     flex: 1;
-    background-color: #e4ccff;
+    background-color:  #15453aa4; /* verde escuro */
     padding: 20px;
     border-radius: 10px;
+    color: #caffef;
 }
 
 
@@ -150,8 +147,9 @@ img {
 #rodape {
     text-align: center;
     padding: 20px;
-    background-color: #5c2d91;
-    color: white;
+    background-color: #01251e; /* verde escuro profundo */
+    color: #a8ffdf;
+    font-weight: 600;
 }
 
 
