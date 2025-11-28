@@ -1,0 +1,175 @@
+/* ====================================== */
+/* ESTILOS GERAIS                         */
+/* ====================================== */
+
+/* Fundo lilás suave: traz leveza e modernidade */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3e8ff;
+    color: #2c2a35;
+}
+
+/* Mantém imagens proporcionais */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ====================================== */
+/* CABEÇALHO MODERNO / TECNOLÓGICO        */
+/* ====================================== */
+
+#topo {
+    background: linear-gradient(135deg, #5c2d91, #8e44ad); /* Gradiente tech */
+    padding: 50px 20px;
+    color: white;
+    box-shadow: 0 4px 20px rgba(94, 0, 143, 0.4); /* Glow */
+}
+
+/* Flex organiza o cabeçalho */
+.topo-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Logo com brilho */
+.logo {
+    width: 110px;
+    filter: drop-shadow(0px 0px 6px rgba(255,255,255,0.4));
+}
+
+/* Título futurista */
+#topo h1 {
+    font-size: 3rem;
+    margin: 0;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Slogan com glow */
+.slogan {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 5px;
+    color: #e3d1ff;
+    text-shadow: 0 0 5px rgba(255,255,255,0.4);
+}
+
+/* Textos institucionais */
+.descricao {
+    margin-top: 15px;
+    line-height: 1.6;
+    font-size: 1rem;
+    max-width: 700px;
+    color: #f5eaff;
+}
+
+/* Linha decorativa futurista */
+#topo::after {
+    content: "";
+    display: block;
+    width: 80%;
+    height: 3px;
+    margin: 30px auto 0;
+    background: linear-gradient(90deg, transparent, #ffffff, transparent);
+    opacity: 0.4;
+}
+
+
+/* ====================================== */
+/* MENU                                   */
+/* ====================================== */
+
+#menu {
+    background-color: #5c2d91;
+}
+
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 10px;
+    display: inline-block;
+}
+
+/* Hover roxo vibrante */
+#menu a:hover {
+    background-color: #8e44ad;
+    border-radius: 5px;
+}
+
+
+/* ====================================== */
+/* CONTEÚDO PRINCIPAL + SIDEBAR           */
+/* ====================================== */
+
+#conteudo {
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+/* Área principal */
+#principal {
+    flex: 3;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Sidebar lilás */
+#lateral {
+    flex: 1;
+    background-color: #e4ccff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* ====================================== */
+/* RODAPÉ                                 */
+/* ====================================== */
+
+#rodape {
+    text-align: center;
+    padding: 20px;
+    background-color: #5c2d91;
+    color: white;
+}
+
+
+/* ====================================== */
+/* RESPONSIVIDADE                         */
+/* ====================================== */
+
+@media (max-width: 768px) {
+    #conteudo {
+        flex-direction: column;
+    }
+
+    #menu ul {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    #topo h1 {
+        font-size: 2.2rem;
+    }
+}
